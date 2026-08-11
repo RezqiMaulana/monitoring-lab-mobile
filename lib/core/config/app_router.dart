@@ -104,7 +104,7 @@ class _SplashScreenState extends State<SplashScreen> {
 
     if (session != null) {
       // Jika ada sesi, lempar ke Home
-      context.go('/home');
+      context.go('/dashboard');
     } else {
       // Jika tidak ada sesi, tendang ke Login
       context.go('/login');
